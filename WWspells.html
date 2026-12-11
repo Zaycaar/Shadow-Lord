@@ -109,6 +109,132 @@
         // DATA ENTRIES (Add your full spell library here)
         const spells = [
 {
+name: "Arrows on the Wind",
+tradition: "Aeromancy",
+tier: "Novice",
+castings: "3, you have at least 10 arrows",
+target: "One Size 5 space within 20 yards",
+duration: "Instantaneous",
+desc: "You toss the arrows up into the air, where the wind snatches and speeds them into the target space. Each creature in that space makes an Agility roll. A creature behind partial cover rolls with 1 boon; a totally covered creature ignores the effect. On a failure, the creature takes 2d6 damage from being struck by an arrow. A creature cannot be targeted by multiple arrows at the same time. You can recover arrows used to cast this spell by normal means."
+},
+{
+name: "Fall of Blossoms",
+tradition: "Aeromancy",
+tier: "Novice",
+castings: "3, reaction when you move at least 2 yards",
+target: "One Size 3 space you can reach",
+duration: "1 minute",
+desc: "Pink and white blossoms swirl through the target space and fill it with partial obscurement. While you are in this space, you impose 1 bane on rolls against your Defense and Agility."
+},
+{
+name: "Brew Love Potion",
+tradition: "Alchemy",
+tier: "Novice",
+castings: "1, perform a ritual, you have a vial; you can expend a casting of this spell to end the frightened affliction on yourself.",
+target: "One pile of uncommon ingredients worth 1 sp",
+duration: "Instantaneous",
+desc: "You assemble and expend the ingredients to produce a love potion that retains potency until consumed. Any creature that drinks the potion makes a Strength roll; a faerie or fiend rolls with 2 boons. On a failure, the creature becomes friendly for 24 hours to the first creature it sees. If it sees no other creature, the potion has no effect."
+},
+{
+name: "Mix Eyebright",
+tradition: "Alchemy",
+tier: "Novice",
+castings: "1, perform a ritual; you can expend a casting of this spell to gain the Dark Vision trait for 1 hour",
+target: "One pile of uncommon ingredients worth 1 sp",
+duration: "Instantaneous",
+desc: "You mix and expend the ingredients to produce an ointment that retains potency until applied. A creature can use an action to smear the ointment into its eyes, which causes them to burn briefly. For 1 hour afterward, the creature can see invisible creatures and objects within 5 yards."
+},
+{
+name: "Faerie Gold",
+tradition: "Alteration",
+tier: "Novice",
+castings: "1; you can expend a casting of this spell to heal 2d6 damage",
+target: "One leaf you hold",
+duration: "24 hours (or see effect)",
+desc: "The target transforms into a bright gold coin and remains in this form for 24 hours, after which time the coin becomes a leaf once more. When a creature other than you touches the coin, that creature makes an Intellect roll; impose 1 bane on the creature’s roll if it is friendly to you. If the creature gets a success, the effect ends early."
+},
+{
+name: "Give Voice",
+tradition: "Alteration",
+tier: "Novice",
+castings: "1; you can expend a casting of this spell to cause one fleshand-blood creature in reach to heal 2d6 damage",
+target: "One beast within 5 yards",
+duration: "8 hours",
+desc: "You bestow the gift of speech upon the target. Choose one language you know—the target now knows this language and can speak it. The Sage determines the target’s personality, disposition, as well as what it knows and can share if willing."
+},
+{
+name: "Slip Through",
+tradition: "Alteration",
+tier: "Novice",
+castings: "3; you can cast this spell without using an action when you move 1 yard",
+target: "you",
+duration: "Instantaneous",
+desc: "You become two-dimensional and gain the Slippery trait until the end of your turn. In addition, you can move through any opening wide enough to permit the passage of air. If the spell ends while you are in such a space, you die, and the ruin of your body squirts out the nearest opening."
+},
+{
+name: "Stray Sod",
+tradition: "Animism",
+tier: "Novice",
+castings: "3",
+target: "Up to five Size 1 spaces on the ground within 10 yards",
+duration: "1 minute",
+desc: "Clumps of uprooted grass appear on the ground in each space. When a creature moves onto the ground in a target space, the grasses reach up from the sod to wrap around the creature’s limbs. The creature makes a Strength roll with 1 bane; on a failure, it becomes held. It remains so until it overcomes the effect with a success on a Strength roll with 1 bane."
+},
+{
+name: "Tree Bond",
+tradition: "Animism",
+tier: "Novice",
+castings: "1",
+target: "One living tree within 10 yards",
+duration: "Special (see effect)",
+desc: "You call out words of friendship to the spirit of the target tree and request one of the following favors:<br><b>• Battle Ally:</b> The tree becomes your ally in combat. When you cast the spell and again at the start of each of your turns for 1 minute, the tree swipes at one creature or object of your choice within 3 yards of it. The creature makes an Agility roll; on a failure, it takes 2d6 damage. <br><b>• Tree Refuge:</b> The tree opens a hole in its body and invites you to climb inside, where you may remain for up to 8 hours. No creature can see you while you reside in the tree. The tree alerts you if it is harmed."
+},
+{
+name: "Secrets of the Stone",
+tradition: "Animism",
+tier: "Novice",
+castings: "1, perform a ritual; you can expend a casting of this spell to increase your Defense by 1 for 1 hour",
+target: "One Size 1 or smaller rock within reach or up to five Size 1/2 or smaller rocks within 10 yards",
+duration: "Instantaneous",
+desc: "You commune with the spirit of the stones. Your target determines the spell’s effect:<br><b>• One Rock in Reach:</b> You can ask the rock a question and receive an answer limited by what the rock’s spirit could know. The spirit knows about everything that happened with 5 yards of it up to a few days ago.<br><b>• Several Rocks in 10 Yards:</b> The rocks uproot themselves and move to different positions you choose within range. The rocks move with a Speed of 1. Once they arrive at their destinations, they settle in place."
+},
+{
+name: "Celestial Raiment",
+tradition: "Astromancy",
+tier: "Novice",
+castings: "1, perform a ritual, you wear no clothing or armor",
+target: "You",
+duration: "8 hours (or see effect)",
+desc: "You gather starlight, weave it, and garb yourself in a set of superior fancy clothing, while a crown of stars rests upon your head. The effect ends early if you touch an object made from iron or if you remove the clothing. The magical clothes grant you the following benefits:<br>• Among the Stars: You can expend 2 yards of your movement and reduce this spell’s duration by 1 hour to teleport yourself to an open space you can see within 10 yards.<br>• Captivating Appearance: You make rolls in social situations with 1 boon. In addition, you can use an action to target one creature that can see and hear you. The creature makes a Will roll; on a failure, its disposition toward you becomes friendly until you do something to worsen it. <br>• Magical Brilliance: While in a space lit by bright light, you impose 1 bane on rolls to attack you made by creatures not immune to the blinded affliction."
+},
+{
+name: "Moon Bridge",
+tradition: "Astromancy",
+tier: "Novice",
+castings: "1, perform a ritual; you can expend a casting of this spell to produce the Moonbeam effect (see below)",
+target: "An empty space up to 10 yards long, 2 yards wide, and 1 inch thick, originating from a point you can see; either end of the space must be in contact with a solid surface",
+duration: "1 hour",
+desc: "Moonlight shines into the target space and solidifies to form a milky white bridge. The bridge can hold any weight and ignores all damage.<br><b>Moonbeam:</b>* You hurl a ray of moonlight at one creature within 10 yards. Make a Will roll against the target’s Agility; on a success, the target takes 4d6 damage and becomes Intellect impaired until the start of your next turn. On a critical success, the target takes an extra 2d6 damage, and the impaired affliction becomes (luck ends). <br>* Effect available via expended casting only"
+},
+{
+name: "Shadow of the Moon",
+tradition: "Astromancy",
+tier: "Novice",
+castings: "3, reaction when a creature you can see attacks you, but before the dice are rolled",
+target: "you",
+duration: "1 turn",
+desc: "A shadow falls across your body, causing you to become invisible until the start of your next turn. While invisible in this way, you take half damage from ordinary sources."
+},
+{
+name: "Will-o'-Wisp",
+tradition: "Astromancy",
+tier: "Novice",
+castings: "3",
+target: "One Size 1 space within 20 yards",
+duration: "1 minute",
+desc: "A bright green light blooms into existence in the target space. When a creature other than you starts its turn with line of sight to the light, the creature makes an Intellect roll; on a success, it becomes immune to this casting of the spell. On a failure, the creature becomes confused (luck ends). <br>You can expend movement to reposition the light; the light moves 1 yard for each yard you expend. When you move the light, each creature confused by it immediately moves an equal distance to follow it."
+},
+{
 name: "Arcane Warrior",
 tradition: "War",
 tier: "Talent",
