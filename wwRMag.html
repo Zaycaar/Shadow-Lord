@@ -87,6 +87,120 @@
         // DATA ENTRIES (Add your full spell library here)
         const spells = [
 {
+name: "Ancestral Hammer",
+tradition: "Sacred Ancestors",
+tier: "Novice",
+castings: "1",
+target: "You",
+duration: "1 minute",
+desc: "<b>Requirement:</b> You have a free hand. <br>The ancestors reward your prayer by producing a heavy, golden hammer in your free hand. When the hammer appears, you can attack with it as part of the casting of this spell. The hammer counts as an off-hand melee weapon that deals 3d6 damage and has the Bludgeoning and Thrown 5 traits. If you throw the hammer, it reappears in your free hand at the start of your next turn or at your feet if you have no hands free. This spell ends early if you become frightened."
+},
+{
+name: "Curse of the Ancestors",
+tradition: "Sacred Ancestors",
+tier: "Novice",
+castings: "1",
+target: "One creature within 10 yards",
+duration: "Instantaneous",
+desc: "You level your finger and bestow the weighty curse of your ancestors upon the target’s head. The target becomes cursed and vulnerable (luck ends both)."
+},
+{
+name: "Gong of Grudges",
+tradition: "Sacred Ancestors",
+tier: "Novice",
+castings: "1",
+target: "Each enemy within 10 yards",
+duration: "See the effect",
+desc: "<b>Requirement:</b> You have a Gong(musical instrument) <br>You bang the gong and choose one descriptor (Secrets, page 96). Each target makes a Will roll; each target with the descriptor you named rolls with 1 bane. On a failure, the enemy becomes vulnerable (luck ends)."
+},
+{
+name: "Helpful Hand",
+tradition: "Sacred Ancestors",
+tier: "Novice",
+castings: "3",
+target: "You",
+duration: "1 hour",
+desc: "A ghostly hand appears in your space. You can use the hand as if it were your own, but with a reach of your Size + 3. It can hold anything you could normally hold in your hand. To push a creature with the hand, target one creature within reach. Make a Will roll with 1 boon against the target’s Strength. On a success, you push the target 5 yards from you; on a critical success, the target also falls prone. <br> When the effect ends, anything the hand holds drops to the ground. You can use an action to end this effect early."
+},
+{
+name: "Storm of Axes",
+tradition: "Sacred Ancestors",
+tier: "Novice",
+castings: "1",
+target: "One creature within 5 yards",
+duration: "Instantaneous",
+desc: "Shining axes appear in the air all around the target and sweep down to strike and chop. The target takes 2d6 damage and makes an Agility roll; on a failure, the target takes an extra 2d6 damage."
+},
+{
+name: "Watchful Spirit",
+tradition: "Sacred Ancestors",
+tier: "Novice",
+castings: "1",
+target: "One Size 1 space within 1 yard",
+duration: "1 minute (see the effect)",
+desc: "You call out to your ancestors to gain their protection. A ghostly spirit of a near ancestor takes shape in the target space. The spirit moves with you to stay within 1 yard of you. It imposes 1 bane on rolls against your Defense, Strength, and Agility, and grants you 1 boon on Strength and Agility rolls to resist harm. When you take damage, you can use a reaction to end this spell early and reduce the damage you take by half."
+},
+{
+name: "Rite of blessed Making",
+tradition: "Sacred Ancestors",
+tier: "Rite",
+requirements: "You spend 1 hour in prayer. You know one expert Spiritualism spell and have all the castings for it. You have rare ingredients worth 1 gp.",
+casting: "Perform a ritual, expend all the castings of one expert Spiritualism spell you know, and expend the required ingredients.",
+target: "One empty Size 1 space within reach",
+duration: "Instantaneous",
+desc: "Name one ordinary object with a value of 2 gp or less. The object appears in the target space. Then, make a luck roll; on a failure, you lose access to this rite until the end of your next downtime period."
+},
+{
+name: "Rite of Righteous Vengeance",
+tradition: "Sacred Ancestors",
+tier: "Rite",
+requirements: "You spend 8 hours in prayer. You know one master Spiritualism spell and have all the castings for it. You have rare ingredients worth 5 gp.",
+casting: "Perform a ritual, expend all the castings of one master Spiritualism spell you know, and expend the required ingredients.",
+target: "One castle, keep, stronghold, or community with a population of 1,000 or less",
+duration: "Instantaneous",
+desc: "Make a case to the Sage about how the people who control the target structure or community wronged you. If the Sage agrees, the ground opens beneath the target and swallows any structures and anyone in it before slamming shut, destroying all swallowed objects and killing all swallowed creatures with Health scores of 90 or less. Creatures who survive the effect make luck rolls; on a failure, they take 20d6 damage and, if incapacitated, suffer the fate described above. Otherwise, they appear prone on the ground in the last space they occupied before you cast this spell. <br>After you produce the rite’s effects, you lose access to it for a year and a day."
+},
+{
+name: "Rite of Spiritual Guidance",
+tradition: "Sacred Ancestors",
+tier: "Rite",
+requirements: "You spend 1 hour in prayer. You know one Spiritualism spell and have all the castings for it. You have uncommon ingredients worth 1 sp.",
+casting: "Perform a ritual, expend all the castings of one Spiritualism spell you know, and expend the required ingredients.",
+target: "You",
+duration: "24 hours",
+desc: "You commune with your ancestor spirits to gain their wisdom in overcoming the challenges you face. Make a luck roll: On a success, you gain 3 insights; on a failure, you gain 1 insight. When you make an attribute roll or luck roll, you can expend an insight to roll an additional d20 and use the highest number rolled. Once you expend the last insight, the effect ends. You lose any unexpended insights when the duration ends."
+},
+{
+name: "Rite of the Homeland",
+tradition: "Sacred Ancestors",
+tier: "Rite",
+requirements: "You spend 1 minute in prayer. You know one Spiritualism spell and have all the castings for it. You have uncommon ingredients worth 1 sp.",
+casting: "Perform a ritual, expend all the castings of one Spiritualism spell you know, and expend the required ingredients.",
+target: "You and any number of allies within a Size 3 space centeredon you",
+duration: "24 hours (or see the effect)",
+desc: "The ritual you perform fills the minds of each target with memories of a place they call home, the goodwill of friends, and the security felt from being with loved ones. For the duration, and for as long as they have line of sight to another target under the effects of this rite, a target imposes 1 bane on rolls against their Will and makes Will rolls to resist harmful effects with 1 boon. If a target becomes frightened, they can end the affliction and become immune to the frightened affliction for 1 minute by ending the rite’s effects on them."
+},
+{
+name: "Rite of the Plentiful Feast",
+tradition: "Sacred Ancestors",
+tier: "Rite",
+requirements: "You spend 1 hour in prayer. You know one expert Spiritualism spell and have all the castings for it. You have rare ingredients worth 1 gp.",
+casting: "Perform a ritual, expend all the castings of one expert Spiritualism spell you know, and expend the required ingredients.",
+target: "Any number of creatures inside a Size 20 space centered on you",
+duration: "Instantaneous",
+desc: "You beseech the ancestor spirits for provisions to feed the people. Provisions enough to feed each target creature for 1 day appear at their feet. Any creature who eats these provisions regains 1d6 Health.<br>Once you produce the rite’s effects, you lose access to it until the end of your next downtime period."
+},
+{
+name: "Rite of the Sacred Oath",
+tradition: "Sacred Ancestors",
+tier: "Rite",
+requirements: "You spend 1 minute in prayer. You know one War spell and have all the castings for it. You have uncommon ingredients worth 1 sp.",
+casting: "Perform a ritual, expend all the castings of one War spell you know, and expend the required ingredients.",
+target: "You and any number of allies within a Size 3 space centered on you",
+duration: "1 hour",
+desc: "You forge a sacred bond between yourself and the other targets to ensure victory in battle. Each target increases their Defense by 1 and their Health score by 5. The effect ends early for targets when they become incapacitated."
+},
+{
 name: "Anamnesus",
 tradition: "Sister Moon",
 tier: "Novice",
