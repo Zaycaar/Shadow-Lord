@@ -87,6 +87,110 @@
         // DATA ENTRIES (Add your full spell library here)
         const spells = [
 {
+name: "Rite of Blessing",
+tradition: "High One",
+tier: "Rite",
+requirements: "You spend 1 minute in prayer. You know one Invocation spell and have all the castings for it. You have uncommon ingredients worth 1 sp.",
+casting: "Perform a ritual, expend all the castings of one Invocation spell you have learned, and expend the required uncommon ingredients.",
+target: "One ally in reach",
+duration: "24 hours (or see the effect)",
+desc: "You touch and bestow three blessings on the target. When the target would make a luck roll, but before rolling the dice, they can expend one blessing to make the roll with 1 boon. Once the target has expended the last blessing, the effect ends early."
+},
+{
+name: "Rite of Bonding",
+tradition: "High One",
+tier: "Rite",
+requirements: "You spend 1 hour in prayer. You know one Invocation spell and have all the castings for it. You have uncommon ingredients worth 1 sp.",
+casting: "Perform a ritual, expend all the castings of one Invocation spell you have learned, and expend the required uncommon ingredients.",
+target: "Up to three allies in reach",
+duration: "24 hours",
+desc: "You touch each target in turn, causing them to feel suffusive warmth— you have magically linked each target. The link enables all targets to experience the feelings and thoughts of other targets, provided they remain within 10 yards of each other. Provided a target is within 10 yards of another target, they make Intellect and Will rolls with 1 boon and impose 1 bane on rolls against their Intellect and Will. If, though, one target becomes Intellect impaired, Will impaired, confused, controlled, or stunned, each other target within range makes a luck roll; on a failure, they gain the same affliction for the same duration."
+},
+{
+name: "Rite of Consecration",
+tradition: "High One",
+tier: "Rite",
+requirements: "You spend 8 hours in prayer. You know one master Invocation spell and have all the castings for it. You have rare ingredients worth 5 gp.",
+casting: "Perform a ritual, expend all the castings of one master Invocation spell you have learned, and expend the required rare ingredients.",
+target: "One structure or part of a structure that can fit inside a Size 30 space.",
+duration: "1 year and 1 day",
+desc: "You beseech the High One to bless a place. Bright light suffuses the target structure before fading after 1 minute. The place now counts as holy ground(see High One, pg 26). Any demon, faerie, fiend, spirit, or undead that starts its turn inside the target structure makes a Will roll with 2 banes. On a success, the creature becomes immune to the effect for 24 hours. On a failure, they become cursed for as long as they remain in the area and for 1 hour thereafter. While cursed in this way, the creature is vulnerable and weakened."
+},
+{
+name: "Rite of Recovery",
+tradition: "High One",
+tier: "Rite",
+requirements: "You spend 1 hour in prayer. You know one Invocation spell and have all the castings for it. You have uncommon ingredients worth 1 sp.",
+casting: "Perform a ritual, expend all the castings of one Invocation spell you have learned, and expend the required uncommon ingredients.",
+target: "One creature within reach",
+duration: "Instantaneous",
+desc: "You touch the target and intone a brief prayer. The target heals damage based on the tier of the spell whose castings you expended. A novice spell enables a target to heal 2d6 damage; an expert spell, 6d6 damage; and a master spell, 10d6 damage."
+},
+{
+name: "Rite of Sanctification",
+tradition: "High One",
+tier: "Rite",
+requirements: "You spend 1 hour in prayer. You know one Invocation spell and have all the castings for it. You have uncommon ingredients worth 1 sp.",
+casting: "Perform a ritual, expend all the castings of one Invocation spell you have learned, and expend the required uncommon ingredients.",
+target: "One dead creature within reach",
+duration: "1 week and 1 day",
+desc: "You place your hand on the target and leave behind a glowing imprint. From it, bands of light spread out and completely encase the target. Any effect that would turn the target undead fails, producing no effect on it."
+},
+{
+name: "Altar of the High One",
+tradition: "High One",
+tier: "Novice",
+castings: "1",
+target: "One empty Size 1 space on the ground within 5 yards",
+duration: "1 minute (or see effect)",
+desc: "A glowing altar appears in the space. Constructed from gold and festooned with winged angels, the object radiates holiness. It has Health 40. If it is destroyed, the spell ends early. <br>The altar grants 1 boon on attribute rolls and luck rolls made by anyone within 5 yards of it who worships the High One."
+},
+{
+name: "Censure",
+tradition: "High One",
+tier: "Novice",
+castings: "3",
+target: "One Size 5 space centered on you",
+duration: "Instantaneous",
+desc: "You speak a prayer of anathema against your enemies. Each enemy in the target space makes a Will roll; a demon, faerie, fiend, spirit, or undead rolls with 1 bane. On a failure, the enemy becomes confused (luck ends)."
+},
+{
+name: "Heavenly Raiment",
+tradition: "High One",
+tier: "Novice",
+castings: "1, perform a ritual",
+target: "You",
+duration: "1 hour (or see effect)",
+desc: "Threads of golden light appear in the air around you, weaving together to cover you in a magical vestment of your faith. The raiment emits dim light, imposes 1 bane on rolls to attack you, and grants you 1 boon on Will rolls. When you would be harmed, you can use a reaction to avoid or mitigate it. If the harm would cause you to take damage, you take half as much. If the harm would cause you to lose Health or gain an affliction, you reduce the amount of Health lost to 0 or you do not gain the affliction. This use of the spell ends the effect early."
+},
+{
+name: "Holy Light",
+tradition: "High One",
+tier: "Novice",
+castings: "3",
+target: "One creature within 20 yards",
+duration: "Instantaneous",
+desc: "You gather between your hands a ball of undulating light, then fling it at the target. The target takes 1d6 damage. Make a Will roll against the target’s Agility. On a success, the target takes an extra 2d6 damage. On a critical success, they instead take an extra 4d6 damage. If the target is a demon, faerie, fiend, spirit, or undead, they make a luck roll also. On a failure, the target becomes blinded until the end of your next turn."
+},
+{
+name: "Proclamation of Denial",
+tradition: "High One",
+tier: "Novice",
+castings: "1",
+target: "One Size 5 space within 30 yards",
+duration: "8 hours",
+desc: "You throw up your hands and shout your proclamation to deny enemies of your faith access to the target area. When an enemy in the target space starts its turn, it becomes vulnerable and weakened until the start of its next turn. If you end the spell early, you cause sacred light to suffuse the area with holy energy that deals 2d6 damage to each demon, faerie, fiend, spirit, and undead in it."
+},
+{
+name: "Spirit Away",
+tradition: "High One",
+tier: "Novice",
+castings: "1, reaction when an ally you can see within 10 yards is harmed",
+target: "The ally that enabled the casting of this spell",
+duration: "Instantaneous",
+desc: "The target becomes invisible and teleports to an empty space within 5 yards of you. The invisibility lasts until the end of your next turn."
+},
+{
 name: "Ancestral Hammer",
 tradition: "Sacred Ancestors",
 tier: "Novice",
