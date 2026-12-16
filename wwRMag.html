@@ -87,6 +87,100 @@
         // DATA ENTRIES (Add your full spell library here)
         const spells = [
 {
+name: "Rite of Changing Seasons",
+tradition: "Sky Father",
+tier: "Rite",
+requirements: "You spend 8 hours in prayer. You know one master Sky Father spell and have all the castings for it. You have exotic ingredients worth 15 gp.",
+casting: "Perform a ritual, expend all the castings of one master Sky Father spell you know, and expend the required ingredients.",
+target: "The land and sky within 100 miles",
+duration: "3 months",
+desc: "You change the season in the target area to a different one. You could turn winter into summer or spring into autumn. Changing the season in this way produces gradual effects that transpire as the Sage decides. For example, turning summer into winter would cause temperatures to plummet and rain to turn to snow, but it takes a bit of time for the green plants to freeze, wither, and die. Similarly, bringing spring to winter might cause the snow and ice to melt, but it takes a few weeks for new plants to grow."
+},
+{
+name: "Rite of Cyclonic Conduct",
+tradition: "Sky Father",
+tier: "Rite",
+requirements: "You spend 1 hour in prayer. You know one expert or master Sky Father spell and have all the castings for it. You have rare ingredients worth 5 gp. You can see the sky.",
+casting: "Perform a ritual, expend all the castings of one expert or master Sky Father spell you know, and expend the required ingredients.",
+target: "You and any number of creatures and unsecured objects you choose inside a Size 5 space centered on you.",
+duration: "Special (see the effect)",
+desc: "Choose one outdoor Size 5 space you have seen at least once within 100 miles. A cyclone forms in the sky and descends to snatch you and each other target so that you all rise into the air and spin about the vortex. The cyclone carries all targets safely to the chosen place, where it deposits them on the ground inside that space. The cyclone travels 2 miles per minute. When it deposits its cargo, the rite ends and the cyclone disappears."
+},
+{
+name: "Rite of Favorable Winds",
+tradition: "Sky Father",
+tier: "Rite",
+requirements: "You spend 1 hour in prayer. You know one Sky Father spell and have all the castings for it. You have uncommon ingredients worth 1 sp.",
+casting: "Perform a ritual, expend all the castings of one Sky Father spell you know, and expend the required ingredients.",
+target: "The sails of one ship you can see within 100 yards",
+duration: "24 hours",
+desc: "The sails fill with strong wind to speed the ship toward its destination. The sails remain filled even if the crew changes their position. In combat, increase the vessel’s Speed by 4."
+},
+{
+name: "Rite of Storm Consecration",
+tradition: "Sky Father",
+tier: "Rite",
+requirements: "You spend 8 hours in prayer, during which time a storm appears in the sky overhead and persists for the duration (see control weather, in Shadow, page 78). You know one master Sky Father spell and have all the castings for it. You have rare ingredients worth 5 gp.",
+casting: "Perform a ritual, expend all the castings of one master Sky Father spell you know, and expend the required ingredients.",
+target: "One structure or part of a structure that can fit inside a Size 30 space",
+duration: "1 year and 1 day",
+desc: "Sky Father blesses the target, which counts as holy ground (see “Monuments to the Sky Father,” page 6). In addition, choose three effects of the control weather spell (Shadow, page 78). These effects persist for the rite’s duration."
+},
+{
+name: "Battering Gust",
+tradition: "Sky Father",
+tier: "Novice",
+castings: "1",
+target: "One creature within 20 yards",
+duration: "Instantaneous",
+desc: "By invoking the Sky Father, you send a punishing wind to batter your foe. Make three Will rolls against the target’s Strength. For each success you get, the target takes 2d6 damage and moves 1 yard away from you. If you get two successes, the target also falls Prone. If you get three successes, it also drops whatever it holds and becomes Vulnerable and Weakened until the end of its next turn."
+},
+{
+name: "Electrified Touch",
+tradition: "Sky Father",
+tier: "Novice",
+castings: "1",
+target: "You",
+duration: "1 hour (see the effect)",
+desc: "Electricity leaps and dances all over your body. You emit dim light until the effect ends. In addition, you generate a pool of charges. You have 2d6 + 3 charges. If you take damage from lightning, you gain an extra 1d6 charges. If you expend the last charge before the effect ends, the spell ends early. <br>Whenever you get a success on a roll for an unarmed attack or to escape, you can expend up to 3 charges from your pool. For each charge expended, the target of your attack (or the creature from which you escape) takes 1d6 damage."
+},
+{
+name: "Flensing Wind",
+tradition: "Sky Father",
+tier: "Novice",
+castings: "1",
+target: "One Size 5 space within 10 yards",
+duration: "Instantaneous",
+desc: "A powerful wind sends a wall of grit, dust, and other debris ripping through creatures inside the target space. Each object in the space takes 3d6 damage. Each creature in the space takes 1d6 damage and makes a Strength roll with 1 bane. On a failure, the creature takes an extra 2d6 damage; on a critical failure, it also falls Prone and becomes Blinded until the end of its next turn. Any creature injured by this damage takes an extra 2d6 damage."
+},
+{
+name: "Sky Fathers Disdain",
+tradition: "Sky Father",
+tier: "Novice",
+castings: "3",
+target: "One creature within 5 yards",
+duration: "Instantaneous",
+desc: "Wind gathers around the target to wrench it off its feet. Make a Will roll with 1 boon against the target’s Strength. On a success, the target becomes Held, rises 2 yards into the air, then flies 2d6 yards in a direction you choose. When it ends this movement, it lands Prone. On a critical success, the target takes 1 damage for each yard it moves in this way. On a failure, you increase your Speed by 3 and become Slippery until the end of your turn."
+},
+{
+name: "Thunderous Denunciation",
+tradition: "Sky Father",
+tier: "Novice",
+castings: "3",
+target: "One Size 3 space you can reach",
+duration: "Instantaneous",
+desc: "You shout your scorn into the target space. Each creature in it becomes Deafened (luck ends) and makes a Strength roll with 1 bane. On a failure, the creature takes 1d6 damage; on a critical failure, it also becomes Confused (luck ends)."
+},
+{
+name: "Unseasonable Temperatures",
+tradition: "Sky Father",
+tier: "Novice",
+castings: "3",
+target: "One Size 3 space within 5 yards",
+duration: "Instantaneous",
+desc: "You raise the temperature in the target space to a sweltering degree or cause it to plunge. Each creature in the space makes a Strength roll; angels, creations, demons, gods, and spirits ignore the effect. On a failure, the creature takes 1d6 damage and becomes Weakened(luck ends)."
+},
+{
 name: "Rite of Blessing",
 tradition: "High One",
 tier: "Rite",
